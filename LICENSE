@@ -1,21 +1,24 @@
-MIT License
+句子检查（sentence-check）免费使用、禁止转售许可 v1.0
 
-Copyright (c) 2026 艾德里斯
+Copyright (c) 2026 艾德里斯（edlisflash）
+https://github.com/edlisflash/sentence-check
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+一、你可以免费做的
+1. 免费下载、安装、使用本软件（含技能包、脚本、检查表与参考文档），个人用途、单位内部使用、商业写作均可，不收费。
+2. 复制、修改本软件供自己或自己团队使用。
+3. 原样免费分享、转载、免费再分发本软件，但必须保留本许可、作者署名「艾德里斯」和来源地址。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+二、你不能做的（禁止转售）
+1. 不得出售、转售、出租、付费解锁本软件，也不得出售、转售其修改版、改名版、精简版或打包版。
+2. 不得把本软件作为付费商品、付费下载、付费会员权益、付费课程或付费社群的主体、卖点或收费理由。
+3. 不得删除、替换作者署名后冒充原创，不得改名换图标宣称是自己开发的；转载、分发须注明来源。
+4. 不得以「收费代安装、收费激活、收费授权」等名义变相收取本软件的费用；用本软件给人改稿、审稿收取的服务费不在此限，但不得把本软件本身当商品卖。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+三、其他
+1. 修改后向外分发，须沿用本许可，并注明已作修改。
+2. 本软件按「现状」提供，不附带任何明示或默示担保；因使用本软件产生的直接或间接损失，作者不承担责任。
+3. 本许可不是开源许可证。超出第一条范围的商业使用（例如随付费产品一并收费分发），须事先取得作者书面许可。
+4. 违反本许可的，作者可要求停止使用、删除副本并保留追究责任的权利。
+
+Free to use (personal, internal, commercial writing). Redistribution must keep this notice.
+Resale, paid access, or repackaging for sale is NOT permitted without written permission.
